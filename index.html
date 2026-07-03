@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG X OTF | Streetwear Without Limits</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <img src="images/logo.jpeg" alt="SDG X OTF">
+
+        <h2>SDG X OTF</h2>
+
+    </div>
+
+    <nav>
+
+        <a href="#">Accueil</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+    <div class="icons">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <i class="fa-regular fa-heart"></i>
+
+       <div class="cart-icon" id="open-cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-count">0</span>
+</div>
+
+    </div>
+
+</header>
+
+<section class="promo-banner">
+    <p>🔥 Livraison gratuite dès 50 000 FCFA • Nouveautés SDG X OTF disponibles maintenant 🔥</p>
+</section>
+
+<!-- PANIER -->
+
+<div class="cart-panel" id="cart-panel">
+
+    <div class="cart-header">
+        <h2>🛒 Mon Panier</h2>
+        <button id="close-cart">&times;</button>
+    </div>
+
+    <div id="cart-items">
+        <p>Votre panier est vide.</p>
+    </div>
+
+    <div class="cart-footer">
+        <h3>Total : <span id="cart-total">0</span> FCFA</h3>
+        
+        <button id="clear-cart">Vider le panier</button>
+
+        <button id="checkout-btn">Commander</button>
+    </div>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+
+            STREETWEAR <br>
+
+            WITHOUT LIMITS
+
+        </h1>
+
+        <p>
+
+            Premium Clothing • Designed for Hustlers
+
+        </p>
+
+        <a href="#collections" class="btn">
+
+            Découvrir
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- SEARCH -->
+
+<section class="search-section">
+
+    <input
+
+    type="text"
+
+    placeholder="Rechercher un produit..."
+
+    id="search">
+
+</section>
+
+<div class="shop-filters">
+
+    <select id="category-filter">
+        <option value="all">Toutes les catégories</option>
+        <option value="tshirt">T-Shirts</option>
+        <option value="hoodie">Hoodies</option>
+    </select>
+
+    <select id="price-filter">
+        <option value="default">Trier par prix</option>
+        <option value="low">Prix croissant</option>
+        <option value="high">Prix décroissant</option>
+    </select>
+
+</div>
+
+<!-- COLLECTIONS -->
+
+<section class="collections"
+
+id="collections">
+
+<h2>
+
+Notre Collection
+
+</h2>
+
+<div class="products"><!-- Produit 1 -->
+<div class="product" data-category="tshirt">
+
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+  <a href="product.html?product=tshirt-black">
+
+    <img src="images/tshirt-noir.jpg" alt="T-shirt Signature Black">
+
+</a>
+
+    <div class="product-info">
+        <h3>T-shirt Signature Black</h3>
+
+        <p class="price">10 000 FCFA</p>
+        
+        <div class="stars">
+    ★★★★★
+</div>
+<div class="size-selector">
+    <button class="size-btn active">L</button>
+    <button class="size-btn">XL</button>
+    <button class="size-btn">XXL</button>
+</div>
+
+<button class="add-cart"
+        data-name="T-shirt Signature Black"
+        data-price="10000"
+        data-image="images/tshirt-noir.jpg">
+            Ajouter au panier
+        </button>
+    </div>
+</div>
+
+<!-- Produit 2 -->
+<div class="product" data-category="tshirt">
+
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+<a href="product.html?product=tshirt-white">
+    <img src="images/tshirt-blanc.jpg" alt="T-shirt Signature White">
+</a>
+
+    <div class="product-info">
+        <h3>T-shirt Signature White</h3>
+
+        <p class="price">10 000 FCFA</p>
+
+         
+        <div class="stars">
+    ★★★★★
+</div>
+<div class="size-selector">
+    <button class="size-btn active">L</button>
+    <button class="size-btn">XL</button>
+    <button class="size-btn">XXL</button>
+</div>
+<button class="add-cart"
+        data-name="T-shirt Signature White"
+        data-price="10000"
+        data-image="images/tshirt-blanc.jpg">
+            Ajouter au panier
+        </button>
+    </div>
+</div>
+
+<!-- Produit 3 -->
+<div class="product" data-category="hoodie">
+
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+<a href="product.html?product=hoodie-black">
+
+    <img src="images/hoodie-noir.jpg" alt="Hoodie Premium Black">
+
+     </a>
+
+    <div class="product-info">
+        <h3>Hoodie Premium Black</h3>
+
+        <p class="price">15 000 FCFA</p>
+        
+        <div class="stars">
+    ★★★★★
+</div>
+<div class="size-selector">
+    <button class="size-btn active">M</button>
+    <button class="size-btn">L</button>
+    <button class="size-btn">XL</button>
+</div>
+<button class="add-cart"
+        data-name="Hoodie Signature Black"
+       data-price="15000"
+        data-image="images/hoodie-noir.jpg">
+            Ajouter au panier
+        </button>
+    </div>
+</div>
+
+<!-- Produit 4 -->
+<div class="product" data-category="tshirt">
+
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+<a href="product.html?product=tshirt-limited-black">
+
+    <img src="images/tshirt-noir-2.jpg" alt="T-shirt Limited Edition">
+
+     </a>
+
+    <div class="product-info">
+        <h3>T-shirt Limited Edition</h3>
+
+        <p class="price">10 000 FCFA</p>
+          
+        <div class="stars">
+    ★★★★★
+</div>
+<div class="size-selector">
+    <button class="size-btn active">L</button>
+    <button class="size-btn">XL</button>
+    <button class="size-btn">XXL</button>
+</div>
+
+<button class="add-cart"
+        data-name="T-shirt Limited Edition Black"
+        data-price="10000"
+        data-image="images/tshirt-noir-2.jpg">
+        
+    Ajouter au panier
+</button>
+    </div>
+</div>
+
+<!-- Produit 5 -->
+<div class="product" data-category="hoodie">
+
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+<a href="product.html?product=hoodie-white">
+
+    <img src="images/hoodie-blanc.jpg" alt="Hoodie White ">
+
+     </a>
+
+    <div class="product-info">
+        <h3>Hoodie White </h3>
+        <p class="price">15 000 FCFA</p>
+
+        <div class="stars">
+            ★★★★★
+        </div>
+        <div class="size-selector">
+    <button class="size-btn active">M</button>
+    <button class="size-btn">L</button>
+    <button class="size-btn">XL</button>
+</div>
+
+        <button class="add-cart"
+        data-name="Hoodie Signature White"
+        data-price="15000"
+        data-image="images/hoodie-blanc.jpg">
+            Ajouter au panier
+        </button>
+    </div>
+</div>
+
+<!-- Produit 6 -->
+<div class="product" data-category="tshirt">
+
+    <div class="favorite">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+<a href="product.html?product=tshirt-limited-white">
+
+    <img src="images/tshirt-blanc-2.jpg" alt="T-shirt White Limited">
+
+     </a>
+
+    <div class="product-info">
+        <h3>T-shirt White Limited</h3>
+
+        <p class="price">10 000 FCFA</p>
+        
+        <div class="stars">
+    ★★★★★
+</div>
+<div class="size-selector">
+    <button class="size-btn active">L</button>
+    <button class="size-btn">XL</button>
+    <button class="size-btn">XXL</button>
+</div>
+
+      <button class="add-cart"
+    data-name="T-shirt Limited Edition White"
+    data-price="10000"
+    data-image="images/tshirt-blanc-2.jpg">
+    Ajouter au panier
+</button>
+    </div>
+</div>
+
+</div>
+
+</section>
+
+<!-- SECTION À PROPOS -->
+
+<section class="about" id="about">
+
+    <div class="about-text">
+
+        <h2>À propos de SDG X OTF</h2>
+
+        <p>
+
+            SDG X OTF est une marque de streetwear premium inspirée
+            de la culture malienne urbaine, de la musique et de l'ambition.
+            Chaque collection est pensée pour offrir un style unique,
+            moderne et authentique.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact</h2>
+
+    <p>📧 Email : boubacarsada17@gmail.com</p>
+    <p>📱 WhatsApp : +223 78 15 21 64</p>
+    <p>📍 Bamako, Mali</p>
+
+    <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Facebook</a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 SDG X OTF - Tous droits réservés.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

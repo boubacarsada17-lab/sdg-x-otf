@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - SDG X OTF</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="checkout-steps">
+
+    <div class="step completed">
+        <span>✓</span>
+        <p>Panier</p>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="step active">
+        <span>2</span>
+        <p>Checkout</p>
+    </div>
+
+    <div class="line"></div>
+
+    <div class="step">
+        <span>3</span>
+        <p>Confirmation</p>
+    </div>
+
+</div>
+
+<div class="checkout-container">
+
+    <div class="checkout-form">
+
+        <div class="checkout-logo">
+    <img src="images/logo.png" alt="SDG X OTF">
+</div>
+
+    <h1>Finaliser votre commande</h1>
+
+    <p id="order-number"></p>
+
+    <form id="checkout-form">
+
+            <input type="text" placeholder="Nom" required>
+
+            <input type="text" placeholder="Prénom" required>
+
+            <input type="tel" placeholder="Téléphone" required>
+
+            <input type="text" placeholder="Adresse" required>
+
+            <input type="text" placeholder="Ville" required>
+
+            <input type="text" placeholder="Pays" required>
+            <label>Mode de livraison</label>
+
+<select required>
+    <option>Livraison à domicile</option>
+    <option>Retrait en magasin</option>
+</select>
+
+<label>Mode de paiement</label>
+
+<select id="payment-method" required>
+    <option value="">Choisir un mode de paiement</option>
+    <option value="orange">Orange Money</option>
+    <option value="wave">Wave</option>
+    <option value="carte">Carte bancaire</option>
+    <option value="especes">Paiement à la livraison</option>
+</select>
+
+            <button type="submit">Confirmer la commande</button>
+
+        </form>
+
+    </div>
+
+    <div class="order-summary">
+
+        <h2>Résumé de la commande</h2>
+
+        <div id="checkout-items"></div>
+
+       <div class="summary-totals">
+
+    <p>Sous-total : <span id="checkout-subtotal">0 FCFA</span></p>
+
+    <p>Livraison : <span id="delivery-fee">1 000 FCFA</span></p>
+
+    <h2>Total : <span id="checkout-total">0 FCFA</span></h2>
+
+</div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
