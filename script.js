@@ -717,12 +717,27 @@ const productsData = {
         description: "Hoodie premium SDG X OTF blanc."
     },
 
-    "tshirt-limited-white": {
-        name: "T-shirt White Limited",
-        price: "10 000 FCFA",
-        image: "images/tshirt-blanc-2.jpg",
-        description: "Édition limitée blanche SDG X OTF."
-    }
+"tshirt-limited-white": {
+    name: "T-shirt White Limited",
+    price: "10 000 FCFA",
+    image: "images/tshirt-blanc-2.jpg",
+    description: "Édition limitée blanche SDG X OTF."
+},
+
+"sdg-x-otf-premium-black": {
+    name: "SDG-X-OTF-Premium-Black",
+    price: "10 000 FCFA",
+    image: "images/SDG-X-OTF-Premium-Black.jpg",
+    description: "Collection Premium SDG X OTF."
+},
+
+"sdg-x-otf-premium-white": {
+    name: "SDG-X-OTF-Premium-White",
+    price: "10 000 FCFA",
+    image: "images/SDG-X-OTF-Premium-White.jpg",
+    description: "Collection Premium SDG X OTF."
+}
+
 };
 
 const params = new URLSearchParams(window.location.search);
@@ -739,5 +754,14 @@ if (
     document.getElementById("product-name").textContent = product.name;
     document.getElementById("product-price").textContent = product.price;
     document.getElementById("product-image").src = product.image;
+
+const thumbs = document.querySelectorAll(".thumb");
+
+thumbs.forEach(img => {
+    img.src = product.image;
+});
+
+document.getElementById("product-description").textContent =
+    product.description;
     document.getElementById("product-description").textContent = product.description;
 }

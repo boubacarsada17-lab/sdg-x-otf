@@ -986,11 +986,21 @@ grid-template-columns:1fr;
 }
 
 .product-image img{
-
     width:100%;
-
+    height:520px;
+    object-fit:cover;
+    object-position:center;
     border-radius:20px;
+}
 
+.product-gallery{
+    align-items:flex-start;
+}
+
+.product-image{
+    width:520px;
+    height:520px;
+    overflow:hidden;
 }
 
 .product-details{
@@ -1061,4 +1071,53 @@ grid-template-columns:1fr;
         transform:translateX(-100%);
     }
 
+}
+.product-gallery{
+    display:flex;
+    gap:20px;
+}
+
+.thumbnails{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.thumb{
+    width:80px;
+    height:80px;
+    object-fit:cover;
+    border:2px solid transparent;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.thumb:hover,
+.thumb.active{
+    border-color:#FFD700;
+}
+.stock{
+    color:#28a745;
+    margin-top:20px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.delivery{
+    color:#ddd;
+    margin-top:10px;
+    margin-bottom:20px;
+    font-size:16px;
+}
+
+/* ===== Taille identique pour toutes les fiches produits ===== */
+
+.product img{
+    width: 100%;
+    height: 256px;   /* Tu peux mettre 280px si tu veux encore plus petit */
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 12px;
 }
